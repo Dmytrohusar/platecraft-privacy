@@ -2,7 +2,7 @@
 
 ## Privacy policy
 
-Last updated: 2026-12-15
+Last updated: 2026-12-22
 
 ### In short
 
@@ -28,7 +28,7 @@ On Android, text on labels is read on the phone by Google ML Kit, which may send
 
 ### Health Connect and Apple Health
 
-Only with your permission, the app reads steps, workouts, calories burned and, if you turn it on, weight. They are shown to you and counted in the daily balance. On iPhone it can also save the water you log, if you choose.
+Only with your permission, the app reads steps, workouts, calories burned and, if you turn it on, weight. They are shown to you and counted in the daily balance. If you turn saving on, it also adds your food (name, calories, nutrients), water and typed weight there; other apps you have allowed can then read them.
 
 This data is never used for advertising or passed to third parties. Imported weight is part of your backup, and therefore of sync if it is on.
 
@@ -52,7 +52,7 @@ Contact: dmytro.husar@gmail.com
 
 ## Політика конфіденційності
 
-Оновлено: 2026-12-15
+Оновлено: 2026-12-22
 
 ### Коротко
 
@@ -78,7 +78,7 @@ PlateCraft Buddy працює без реєстрації. Профіль, що�
 
 ### Health Connect і Apple Health
 
-Лише з вашого дозволу застосунок читає кроки, тренування, витрачені калорії та, якщо ви ввімкнули, вагу. Вони показуються у вас і враховуються в балансі дня. На iPhone за бажанням записується випита вода.
+Лише з вашого дозволу застосунок читає кроки, тренування, витрачені калорії та, якщо ви ввімкнули, вагу. Вони показуються у вас і враховуються в балансі дня. Якщо ви ввімкнете запис, застосунок додає туди вашу їжу (назву, калорії, поживні речовини), воду та введену вагу; їх тоді можуть читати інші застосунки, яким ви це дозволили.
 
 Ці дані не використовуються для реклами й не передаються стороннім. Імпортована вага входить у резервну копію, а отже й у синхронізацію, якщо вона увімкнена.
 
